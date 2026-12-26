@@ -1,0 +1,21 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.pyc
+
+# Virtual environments
+.venv/
+venv/
+
+# Environment variables & secrets
+.env
+
+# OS & logs
+.DS_Store
+*.log
+
+# Test / build artifacts
+.pytest_cache/
+dist/
+build/
+*.egg-info/
+capture/
